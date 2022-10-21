@@ -21,3 +21,5 @@ fastqc *.fastq.gz
 ```
 
 Then, I `scp` the outputted .html files over to my Desktop. You can also run multiqc on files to get an aggregated .html file, but it is not installed on the server and is managed through python.
+
+Based on my visual analysis of the .html files, I think that we can easily quality filter for a Q30.
