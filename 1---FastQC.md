@@ -1,0 +1,23 @@
+# Running FastQC
+
+FastQC is already on the ISAAC server (v0.11.9).
+
+```
+module load fastqc
+```
+
+In my directory, I made a folder called `rnaseq_analysis` that contains my `raw_sequences`. I'm first going to make a directory for my FastQC analysis, and then soft link my files over to it.
+
+```
+mkdir 1_fastqc
+cd 1_fastqc/
+ln -s ../*.fastq.gz .
+```
+
+Once the files are soft-linked, checked by using `ls`, I will run FastQC using #SBATCH on ISAAC.
+
+```
+fastqc *.fastq.gz
+```
+
+Then, I `scp` the outputted .html files over to my Desktop. You can also run multiqc on files to get an aggregated .html file, but it is not installed on the server and is managed through python.
