@@ -6,7 +6,7 @@ FastQC is already on the ISAAC server (v0.11.9).
 module load fastqc
 ```
 
-In my directory, I made a folder called `rnaseq_analysis` that contains my `raw_sequences`. I'm first going to make a directory for my FastQC analysis, and then soft link my files over to it.
+In my directory, I made a folder called `rnaseq_analysis` that contains my `raw_sequences`. I'm first going to make a directory for my FastQC analysis, and then soft link my files over to it. My `pwd` looks something like `~/<username>/rnaseq_analysis/`.
 
 ```
 mkdir 1_fastqc
