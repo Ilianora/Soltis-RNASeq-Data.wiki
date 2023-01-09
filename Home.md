@@ -5,3 +5,5 @@ Welcome to the Soltis-RNASeq-Data wiki!
 [[2 - Merging Lanes]]
 
 [[3 - Trimming Reads]]
+
+[[4 - Mapping Reads]]
