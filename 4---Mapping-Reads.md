@@ -44,9 +44,9 @@ nano mapsalmon.sh
 #SBATCH -J mapsalmon_mh
 #SBATCH --nodes=1
 #SBATCH --ntasks=8
-#SBATCH -A ACF-UTK0171
-#SBATCH -p condo-ut-genomics
-#SBATCH -q genomics
+#SBATCH -A XX
+#SBATCH -p XX
+#SBATCH -q XX
 #SBATCH -t 10:00:00
 #SBATCH --mem-per-cpu=4G
 #SBATCH --mail-type=BEGIN,END,FAIL
