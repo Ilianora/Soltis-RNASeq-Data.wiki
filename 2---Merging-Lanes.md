@@ -1,6 +1,6 @@
 # Merging my Lane 1 and Lane 2 reads
 
-Because this were run on separate lanes and I have determined that all my sequences are usable, I am going to merge my lanes. I found a script on the internet that I've modified (barely) for my samples. I just wanted it to tell me which sample it was on, so I added that into the `echo` output.
+Because these samples were run on separate lanes and I have determined that all my sequences are usable, I am going to merge my lanes. I found a script on the internet that I've modified (barely) for my samples. I just wanted it to tell me which sample it was on, so I added that into the `echo` output.
 
 ```
 
