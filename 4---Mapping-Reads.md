@@ -71,14 +71,14 @@ done
 sbatch mapsalmon.sh
 ```
 
-# Mapping reads with bowtie2
+# Mapping reads with HiSat2+StringTie2 Pipeline
 
-This requires that you've set up Miniconda on your server before beginning.
+Even when trying to recover reads in Salmon, I had relatively low mapping rates. In order to try to solve this, I'm going to try to do transcript assembly first before remapping to Salmon.
+
+Download the appropriate software (I followed [this](https://davetang.org/muse/2017/10/25/getting-started-hisat-stringtie-ballgown/) tutorial).
 
 ```
-conda create -n bowtie
-conda activate bowtie
-conda install bowtie2
+
 ```
 
 
